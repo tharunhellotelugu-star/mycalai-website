@@ -1,46 +1,45 @@
 /* MyCal AI site theme — mirrors the Android app (ui/theme/Color.kt, Type.kt):
-   Inter throughout, Material 3 deep-violet scheme, pill buttons, tonal cards,
+   Inter throughout, black & white scheme (app 1.3+), pill buttons, tonal cards,
    and the app's dark scheme. Loaded after each page's inline <style>, so it
    overrides typography/colour and adds the phone layout. */
 
 :root{
   color-scheme:light dark;
-  --paper:#FEF7FF;            /* M3Background */
-  --surface:#FFFFFF;          /* M3Surface */
-  --surface-variant:#F3EDF7;  /* M3SurfaceVariant */
-  --ink:#1D1B20;              /* M3OnSurface */
-  --ink-soft:#49454F;         /* M3OnSurfaceVariant */
-  --violet:#6750A4;           /* M3Primary */
-  --on-violet:#FFFFFF;        /* M3OnPrimary */
-  --violet-deep:#21005D;      /* M3OnPrimaryContainer */
-  --violet-container:#EADDFF; /* M3PrimaryContainer */
-  --secondary-container:#E8DEF8;
-  --line:#CAC4D0;             /* M3OutlineVariant */
-  --nav-bg:rgba(254,247,255,.86);
-  --shadow:0 1px 2px rgba(29,27,32,.08),0 2px 6px rgba(29,27,32,.06);
-  --shadow-lift:0 4px 8px rgba(29,27,32,.08),0 12px 28px -10px rgba(103,80,164,.28);
+  --paper:#FFFFFF;
+  --surface:#FFFFFF;
+  --surface-variant:#F2F2F2;
+  --ink:#0A0A0A;
+  --ink-soft:#555555;
+  --violet:#000000;           /* primary: black (app is black & white since 1.3) */
+  --on-violet:#FFFFFF;
+  --violet-deep:#000000;
+  --violet-container:#EDEDED;
+  --secondary-container:#EDEDED;
+  --line:#DDDDDD;
+  --nav-bg:rgba(255,255,255,.86);
+  --shadow:0 1px 2px rgba(0,0,0,.08),0 2px 6px rgba(0,0,0,.06);
+  --shadow-lift:0 4px 8px rgba(0,0,0,.08),0 12px 28px -10px rgba(0,0,0,.22);
   --font:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
 }
 @media (prefers-color-scheme:dark){
   :root{
-    --paper:#141218;
-    --surface:#1D1B20;
-    --surface-variant:#2B2930;
+    --paper:#000000;
+    --surface:#121212;
+    --surface-variant:#1E1E1E;
     --ink:#FFFFFF;
-    --ink-soft:#E6E0E9;
-    --violet:#D0BCFF;
-    --on-violet:#381E72;
-    --violet-deep:#EADDFF;
-    --violet-container:#4F378B;
-    --secondary-container:#4A4458;
-    --line:#49454F;
-    --nav-bg:rgba(20,18,24,.86);
+    --ink-soft:#B3B3B3;
+    --violet:#FFFFFF;
+    --on-violet:#000000;
+    --violet-deep:#FFFFFF;
+    --violet-container:#2A2A2A;
+    --secondary-container:#2A2A2A;
+    --line:#333333;
+    --nav-bg:rgba(0,0,0,.86);
     --shadow:0 1px 2px rgba(0,0,0,.4);
     --shadow-lift:0 12px 28px -10px rgba(0,0,0,.6);
   }
   /* Light feature-icon tiles stay readable as tonal chips on the dark ground. */
   .feature .ficon{filter:saturate(1.1);}
-  img[src$="logo.png"]{background:#fff;}
 }
 
 html{-webkit-text-size-adjust:100%;}
